@@ -15,22 +15,22 @@ const ignored = yargs.
         i18nArgs.
             demandCommand(1).
             command('extract-webapp',
-                'Read the source code, find all the translations string from a webapp (used by plugin webapps via "make i18n-extract") and write them to the file <webapp-dir>/i18n/en.json',
+                'Read the source code, find all the translation strings from a webapp (used by plugin webapps via "make i18n-extract") and write them to the file <webapp-dir>/i18n/en.json',
                 () => { /* empty function */ },
                 i18nHandlers.i18nExtractWebapp,
             ).
             command('extract-desktop',
-                'Read the source code, find all the translations string from desktop and write them to the file desktop/i18n/en.json',
+                'Read the source code, find all the translation strings from desktop and write them to the file desktop/i18n/en.json',
                 () => { /* empty function */ },
                 i18nHandlers.i18nExtractDesktop,
             ).
             command('extract-mobile',
-                'Read the source code, find all the translations string from mattermost-mobile and write them to the file mattermost-mobile/assets/base/i18n/en.json.',
+                'Read the source code, find all the translation strings from mattermost-mobile and write them to the file mattermost-mobile/assets/base/i18n/en.json.',
                 () => { /* empty function */ },
                 i18nHandlers.i18nExtractMobile,
             ).
             command('check-mobile',
-                'Read the source code, find all the translations string, and show you the differences with the current i18n/en.json files',
+                'Read the source code, find all the translation strings, and show you the differences with the current i18n/en.json file',
                 () => { /* empty function */ },
                 i18nHandlers.i18nCheckMobile,
             ).
@@ -40,7 +40,7 @@ const ignored = yargs.
                 i18nHandlers.i18nCheckEmptySrcMobile,
             ).
             command('clean-empty',
-                'Read the translation files other than the english base file, find all the empty translation strings and remove the translation item',
+                'Read the translation files other than the English base file, find all the empty translation strings and remove the translation item',
                 (cleanAllArgs) => {
                     cleanAllArgs.demandOption('mobile-dir').
                         option('check', {
@@ -56,7 +56,7 @@ const ignored = yargs.
                 i18nHandlers.i18nCleanEmpty,
             ).
             command('clean-empty-mobile',
-                'Read the translation files other than the english base file, find all the empty translation strings and remove the translation item',
+                'Read the translation files other than the English base file, find all the empty translation strings and remove the translation item',
                 (cleanAllArgs) => {
                     cleanAllArgs.demandOption('mobile-dir').
                         option('check', {
